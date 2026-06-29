@@ -1,0 +1,16 @@
+# WordPress / WooCommerce local artifacts
+vendor/
+node_modules/
+*.log
+*.zip
+.DS_Store
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Test and build output
+coverage/
+build/
+dist/

@@ -1,0 +1,20 @@
+# macOS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Dependency directories
+vendor/
+node_modules/
+
+# Logs and local env
+*.log
+.env
+.env.*
+!.env.example
+
+# Build and package output
+coverage/
+build/
+dist/
+*.zip
